@@ -10,10 +10,9 @@ import lombok.*;
 @NoArgsConstructor
 @ToString
 @Entity
-public class Book {
+public class BookDTO {
 
     @Id
-
     private Long id;
     private String title;
     private String author;
